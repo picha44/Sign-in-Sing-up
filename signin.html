@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="login-container">
+
+        <div class="login-icon">
+            <i class="fa-solid fa-cloud"></i>
+        </div>
+        <h2 class="login-topic">Sign In Icloud</h2>
+
+        <form method="post" action="#">
+            <label for="username">Username or email address</label>
+            <input type="text" id="username" name="username" required placeholder="Enter your username">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required placeholder="Enter your password">
+
+            <button type="submit" class="btn-submit">Sign In</button>
+
+            <div class="divider">
+                <hr class="divider-line">
+                <span class="divider-text">or</span>
+            </div>
+
+            <button class="btn-social">
+                <i class="fa-brands fa-apple"></i>Sign in with Apple
+            </button>
+
+            <button class="btn-social">
+                <i class="fa-solid fa-key"></i> Sign in with Passkey
+            </button>
+
+            <div class="signup-link">
+                <span>Don't have an account?</span> <a href="#">Create an account.</a>
+
+
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>
